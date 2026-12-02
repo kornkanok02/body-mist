@@ -1,0 +1,486 @@
+/* =========================================================
+   Body Scent — Theme Stylesheet
+   แนวทาง: พรีเมียม เรียบหรู มินิมอล โทนขาว-ครีม-เบจเข้ม
+   เน้นด้วยสีทอง/บรอนซ์อ่อน ระยะห่างโปร่ง ไม่แน่นอัด
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Work+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+  /* ---- Color tokens ---- */
+  --color-bg: #FBF8F3;          /* ขาวครีมอุ่น */
+  --color-surface: #FFFFFF;      /* พื้นผิวการ์ด/บล็อก */
+  --color-beige-deep: #E7DCC9;   /* เบจเข้มสำหรับเส้นแบ่ง/พื้นรอง */
+  --color-text: #332B22;         /* น้ำตาลเข้มเกือบดำ ใช้แทนสีดำสนิท */
+  --color-text-soft: #6F6555;    /* ข้อความรอง */
+  --color-accent: #A67C45;       /* ทอง/บรอนซ์อ่อน */
+  --color-accent-deep: #7C5A30;  /* บรอนซ์เข้ม สำหรับ hover */
+  --color-border: #DDD2BC;       /* เส้นขอบบางสีนุ่ม */
+
+  /* ---- Mood accents (ใช้แตะเบาๆ เท่านั้น) ---- */
+  --mood-fresh: #3F5C4E;
+  --mood-sweet: #6B5B8A;
+  --mood-confident: #3E4B5C;
+  --mood-romance: #B5656A;
+
+  /* ---- Typography ---- */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Work Sans', -apple-system, 'Segoe UI', sans-serif;
+
+  /* ---- Spacing scale (ระยะห่างโปร่ง) ---- */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.75rem;
+  --space-lg: 3rem;
+  --space-xl: 5rem;
+  --space-2xl: 8rem;
+
+  /* ---- Layout ---- */
+  --content-max: 1120px;
+  --radius-sm: 2px;
+  --transition: 0.25s ease;
+}
+
+/* =========================================================
+   Reset & base
+   ========================================================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================================================
+   Typography
+   ========================================================= */
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0;
+  color: var(--color-text);
+  letter-spacing: 0.01em;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 4vw + 1rem, 3.75rem);
+  font-weight: 500;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 2.5vw + 1rem, 2.5rem);
+}
+
+h3 {
+  font-size: 1.375rem;
+  font-weight: 600;
+}
+
+p {
+  margin: 0 0 var(--space-sm) 0;
+  max-width: 62ch;
+  color: var(--color-text);
+}
+
+.text-soft {
+  color: var(--color-text-soft);
+}
+
+.subhead {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--color-text-soft);
+  max-width: 50ch;
+}
+
+/* อักษรเฉียงสไตล์ signature สำหรับใช้แทนการเน้นสีฉูดฉาด */
+em.accent-text {
+  font-style: italic;
+  color: var(--color-accent-deep);
+}
+
+/* =========================================================
+   Layout helpers
+   ========================================================= */
+.container {
+  width: 100%;
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+.section {
+  padding: var(--space-2xl) 0;
+}
+
+.section--tight {
+  padding: var(--space-xl) 0;
+}
+
+.section-head {
+  margin-bottom: var(--space-lg);
+  max-width: 48ch;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid var(--color-border);
+  margin: var(--space-lg) 0;
+}
+
+.grid {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.grid--2 { grid-template-columns: repeat(2, 1fr); }
+.grid--3 { grid-template-columns: repeat(3, 1fr); }
+.grid--4 { grid-template-columns: repeat(4, 1fr); }
+
+/* =========================================================
+   Buttons
+   ========================================================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.75rem;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-text);
+  background: transparent;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background-color var(--transition), color var(--transition), border-color var(--transition);
+}
+
+.btn:hover {
+  background-color: var(--color-text);
+  color: var(--color-bg);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--color-accent-deep);
+  outline-offset: 2px;
+}
+
+.btn--primary {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-surface);
+}
+
+.btn--primary:hover {
+  background-color: var(--color-accent-deep);
+  border-color: var(--color-accent-deep);
+  color: var(--color-surface);
+}
+
+.btn--ghost {
+  border-color: var(--color-border);
+  color: var(--color-text-soft);
+}
+
+.btn--ghost:hover {
+  background-color: var(--color-beige-deep);
+  color: var(--color-text);
+  border-color: var(--color-beige-deep);
+}
+
+/* =========================================================
+   Navigation
+   ========================================================= */
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.nav__logo {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.nav__links {
+  display: flex;
+  gap: var(--space-md);
+  font-size: 0.95rem;
+  color: var(--color-text-soft);
+}
+
+.nav__links a {
+  transition: color var(--transition);
+}
+
+.nav__links a:hover {
+  color: var(--color-accent-deep);
+}
+
+/* =========================================================
+   Product card
+   ========================================================= */
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  padding: var(--space-md);
+  transition: border-color var(--transition), transform var(--transition);
+}
+
+.card:hover {
+  border-color: var(--color-text-soft);
+}
+
+.card__image {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  margin-bottom: var(--space-sm);
+  background-color: var(--color-beige-deep);
+}
+
+.card__mood {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  color: var(--color-text-soft);
+  margin-bottom: var(--space-xs);
+}
+
+.card__mood::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+.card__title {
+  margin-bottom: 0.25rem;
+}
+
+.card__meta {
+  font-size: 0.875rem;
+  color: var(--color-text-soft);
+  margin-bottom: var(--space-sm);
+}
+
+.card__price {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--color-text);
+  margin-bottom: var(--space-sm);
+}
+
+/* ---- Mood accent colors: แตะเบาๆ เฉพาะจุดเล็ก ---- */
+.mood-fresh { color: var(--mood-fresh); }
+.mood-sweet { color: var(--mood-sweet); }
+.mood-confident { color: var(--mood-confident); }
+.mood-romance { color: var(--mood-romance); }
+
+.mood-fresh .card__title { border-bottom: 2px solid var(--mood-fresh); display: inline-block; padding-bottom: 2px; }
+.mood-sweet .card__title { border-bottom: 2px solid var(--mood-sweet); display: inline-block; padding-bottom: 2px; }
+.mood-confident .card__title { border-bottom: 2px solid var(--mood-confident); display: inline-block; padding-bottom: 2px; }
+.mood-romance .card__title { border-bottom: 2px solid var(--mood-romance); display: inline-block; padding-bottom: 2px; }
+
+/* =========================================================
+   Hero
+   ========================================================= */
+.hero {
+  padding: var(--space-2xl) 0;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.hero__eyebrow {
+  font-size: 0.95rem;
+  color: var(--color-text-soft);
+  margin-bottom: var(--space-sm);
+}
+
+.hero__title {
+  margin-bottom: var(--space-md);
+}
+
+.hero__actions {
+  display: flex;
+  gap: var(--space-sm);
+  margin-top: var(--space-lg);
+}
+
+.hero__image {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  background-color: var(--color-beige-deep);
+}
+
+/* =========================================================
+   Footer
+   ========================================================= */
+.footer {
+  border-top: 1px solid var(--color-border);
+  padding: var(--space-xl) 0;
+  color: var(--color-text-soft);
+  font-size: 0.9rem;
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.footer__brand {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--color-text);
+  margin-bottom: var(--space-xs);
+}
+
+.footer__links a {
+  display: block;
+  padding: 0.3rem 0;
+  transition: color var(--transition);
+}
+
+.footer__links a:hover {
+  color: var(--color-accent-deep);
+}
+
+/* =========================================================
+   Forms (เช่น ฟอร์มสั่งซื้อ)
+   ========================================================= */
+label {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--color-text-soft);
+  margin-bottom: 0.4rem;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-text);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 0.9rem;
+  margin-bottom: var(--space-md);
+  transition: border-color var(--transition);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+@media (max-width: 960px) {
+  .grid--4 { grid-template-columns: repeat(2, 1fr); }
+  .grid--3 { grid-template-columns: repeat(2, 1fr); }
+  .footer__grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 720px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__image {
+    order: -1;
+  }
+
+  .nav__links {
+    gap: var(--space-sm);
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 560px) {
+  :root {
+    --space-2xl: 4.5rem;
+    --space-xl: 3rem;
+  }
+
+  .grid--2,
+  .grid--3,
+  .grid--4 {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}

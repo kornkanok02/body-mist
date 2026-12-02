@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fresh-30",
+    "name": "Body Scent Fresh",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/fresh.jpg",
+    "description": "กลิ่นสดชื่นของซิตรัสและใบไม้สีเขียว ให้ความรู้สึกสะอาด ปลอดโปร่ง เหมาะกับทุกวัน"
+  },
+  {
+    "id": "fresh-100",
+    "name": "Body Scent Fresh",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/fresh.jpg",
+    "description": "กลิ่นสดชื่นของซิตรัสและใบไม้สีเขียว ให้ความรู้สึกสะอาด ปลอดโปร่ง เหมาะกับทุกวัน"
+  },
+  {
+    "id": "sweet-30",
+    "name": "Body Scent Sweet",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/sweet.jpg",
+    "description": "กลิ่นหวานละมุนของวานิลลาและดอกไม้ขาว อบอุ่นและน่าหลงใหล"
+  },
+  {
+    "id": "sweet-100",
+    "name": "Body Scent Sweet",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/sweet.jpg",
+    "description": "กลิ่นหวานละมุนของวานิลลาและดอกไม้ขาว อบอุ่นและน่าหลงใหล"
+  },
+  {
+    "id": "confident-30",
+    "name": "Body Scent Confident",
+    "mood": "confident",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/confident.jpg",
+    "description": "กลิ่นไม้หอมและมัสก์ที่หนักแน่น มั่นคง ให้ความรู้สึกน่าเชื่อถือและเป็นผู้นำ"
+  },
+  {
+    "id": "confident-100",
+    "name": "Body Scent Confident",
+    "mood": "confident",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/confident.jpg",
+    "description": "กลิ่นไม้หอมและมัสก์ที่หนักแน่น มั่นคง ให้ความรู้สึกน่าเชื่อถือและเป็นผู้นำ"
+  },
+  {
+    "id": "romance-30",
+    "name": "Body Scent Romance",
+    "mood": "romance",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/romance.jpg",
+    "description": "กลิ่นดอกกุหลาบและมัสก์อ่อนๆ อ่อนหวานแบบมีเสน่ห์ เหมาะกับค่ำคืนพิเศษ"
+  },
+  {
+    "id": "romance-100",
+    "name": "Body Scent Romance",
+    "mood": "romance",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/romance.jpg",
+    "description": "กลิ่นดอกกุหลาบและมัสก์อ่อนๆ อ่อนหวานแบบมีเสน่ห์ เหมาะกับค่ำคืนพิเศษ"
+  },
+  {
+    "id": "rollon-fresh",
+    "name": "Body Scent Fresh Roll-On",
+    "mood": "fresh",
+    "type": "rollon",
+    "size": "travel",
+    "price": 149,
+    "image": "images/fresh.jpg",
+    "description": "โรลออนกลิ่น Fresh พกพาง่าย ซึมซาบไว เหมาะกับการพกติดกระเป๋า"
+  },
+  {
+    "id": "rollon-sweet",
+    "name": "Body Scent Sweet Roll-On",
+    "mood": "sweet",
+    "type": "rollon",
+    "size": "travel",
+    "price": 149,
+    "image": "images/sweet.jpg",
+    "description": "โรลออนกลิ่น Sweet พกพาง่าย ซึมซาบไว เหมาะกับการพกติดกระเป๋า"
+  }
+]

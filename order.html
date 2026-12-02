@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ยืนยันการสั่งซื้อ | Body Scent</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="container">
+  <nav class="nav">
+    <a href="index.html" class="nav__logo">Body Scent</a>
+    <ul class="nav__links">
+      <li><a href="index.html">หน้าแรก</a></li>
+      <li><a href="product.html">สินค้าทั้งหมด</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="container section--tight" style="max-width: 640px;">
+    <div class="section-head">
+      <h1>ยืนยันการสั่งซื้อ</h1>
+      <p class="subhead">กรอกข้อมูลให้ครบถ้วน ทีมงานจะติดต่อกลับเพื่อยืนยันและนัดจัดส่งสินค้า</p>
+    </div>
+
+    <form id="orderForm">
+      <label for="customerName">ชื่อลูกค้า</label>
+      <input type="text" id="customerName" name="customerName" placeholder="ชื่อ-นามสกุล" required>
+
+      <label for="contact">เบอร์โทร / Line</label>
+      <input type="text" id="contact" name="contact" placeholder="เบอร์โทรศัพท์หรือ Line ID" required>
+
+      <label for="items">รายการสินค้า</label>
+      <input type="text" id="items" name="items" placeholder="เช่น Body Scent Fresh 30ml" required>
+
+      <label for="total">จำนวนเงินรวม (บาท)</label>
+      <input type="number" id="total" name="total" min="0" step="1" placeholder="0" required>
+
+      <label for="note">หมายเหตุ</label>
+      <textarea id="note" name="note" rows="4" placeholder="ที่อยู่จัดส่ง หรือข้อความเพิ่มเติม (ถ้ามี)"></textarea>
+
+      <button type="submit" class="btn btn--primary">ยืนยันสั่งซื้อ</button>
+    </form>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__brand">Body Scent</div>
+        <p class="text-soft">Your Mood, Your Scent — กลิ่นหอมที่ใช่ ในทุกจังหวะอารมณ์ของคุณ</p>
+      </div>
+      <div class="footer__links">
+        <a href="index.html">หน้าแรก</a>
+        <a href="product.html">สินค้าทั้งหมด</a>
+      </div>
+      <div class="footer__links">
+        <a href="#">Line: @bodyscent</a>
+        <a href="#">IG: @bodyscent.th</a>
+      </div>
+    </div>
+    <p class="text-soft">&copy; 2026 Body Scent. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
